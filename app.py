@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 import numpy as np
-#fgfg
+#fgfg   
 def main():
     st.set_page_config(page_title="Streamlit AWS Docker", page_icon="🚀")
     
